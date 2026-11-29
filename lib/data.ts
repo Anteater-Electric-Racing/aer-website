@@ -21,63 +21,49 @@ import {
 
 export const SPONSOR_TIERS = [
   {
-    name: "Title",
-    amount: "$10,000+",
-    icon: Trophy,
+    name: "Bronze",
+    amount: "$1,000+",
+    icon: Star,
     benefits: [
-      "Choice of logo size and placement on car",
-      "Collaboration with designers on livery for car",
-      "Invitation to lab and design fair",
-      "Resume database access",
-      "Logo on team wear",
-      "Social media promotion",
-      "Featured on website",
-    ],
-  },
-  {
-    name: "Platinum",
-    amount: "$5,000+",
-    icon: Award,
-    benefits: [
-      "Extra large logo on car",
-      "Invitation to lab and design fair",
-      "Resume database access",
-      "Logo on team wear",
-      "Social media promotion",
-      "Featured on website",
-    ],
-  },
-  {
-    name: "Gold",
-    amount: "$3,500+",
-    icon: Medal,
-    benefits: [
-      "Large logo on car",
-      "Resume database access",
-      "Logo on team wear",
-      "Social media promotion",
-      "Featured on website",
+      "Addition to website sponsor wall",
+      "Feature on social media platforms",
+      "Small logo on car",
     ],
   },
   {
     name: "Silver",
     amount: "$2,000+",
-    icon: Star,
+    icon: Medal,
     benefits: [
+      "Addition to website sponsor wall",
+      "Feature on social media platforms",
       "Medium logo on car",
       "Logo on team wear",
-      "Social media promotion",
-      "Featured on website",
     ],
   },
   {
-    name: "Partner",
-    amount: "$1,000+",
-    icon: Heart,
+    name: "Gold",
+    amount: "$3,500+",
+    icon: Award,
     benefits: [
-      "Small logo on car",
-      "Social media promotion",
-      "Featured on website",
+      "Addition to website sponsor wall",
+      "Feature on social media platforms",
+      "Large logo on car",
+      "Logo on team wear",
+      "Media/photo day",
+    ],
+  },
+  {
+    name: "Platinum",
+    amount: "$5,000+",
+    icon: Trophy,
+    benefits: [
+      "Addition to website sponsor wall",
+      "Feature on social media platforms",
+      "Extra large logo on car",
+      "Logo on team wear",
+      "Media/photo day",
+      "Company recruitment / info session / resume collection",
     ],
   },
 ];
@@ -86,7 +72,7 @@ export const SPONSOR_TIERS = [
 // CURRENT SPONSORS
 // =========================================
 
-export type SponsorTier = "Title" | "Platinum" | "Gold" | "Silver" | "Partner";
+export type SponsorTier = "Platinum" | "Gold" | "Silver" | "Bronze";
 
 export interface Sponsor {
   name: string;
@@ -99,7 +85,7 @@ export interface Sponsor {
 export const CURRENT_SPONSORS: Sponsor[] = [
   {
     name: "Welsh Advisors",
-    tier: "Title",
+    tier: "Platinum",
     logo: "/sponsor-logos/welshadvisors_logo.png",
     url: "https://www.welshadvisors.com/",
     scale: 1.8,
@@ -165,25 +151,25 @@ export const CURRENT_SPONSORS: Sponsor[] = [
   },
   { //Not sure if this sponsor is for this year
     name: "Perficient",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/perficient_logo.jpg",
     url: "https://www.perficient.com/",
   },
   { //Not sure if this sponsor is for this year
     name: "Murata Electronics",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/murataelectronics_logo.png",
     url: "https://www.murata.com/en-us",
   },
   { //Not sure if this sponsor is for this year
     name: "SendCutSend",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/sendcutsend_logo.png",
     url: "https://sendcutsend.com/",
   },
   {
     name: "Performance Composites",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/performancecomposites_logo.png",
     url: "https://performancecomposites.com/",
   },
@@ -201,25 +187,25 @@ export const CURRENT_SPONSORS: Sponsor[] = [
   },
   {
     name: "Bender",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/bender_logo.svg",
     url: "https://www.benderinc.com/",
   },
   {
     name: "Milspec Wiring",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/milspecwiring_logo.png",
     url: "https://www.milspecwiring.com/",
   },
   {
     name: "Data Electronic Services",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/data_electronic_services_logo.png",
     url: "https://despcb.com/",
   },
   {
     name: "HiMAC",
-    tier: "Partner",
+    tier: "Bronze",
     logo: "/sponsor-logos/himac_logo.png",
     url: "https://himac2.uci.edu/",
   },

@@ -5,11 +5,10 @@ import { SPONSOR_TIERS, CURRENT_SPONSORS } from "@/lib/data";
 import { Check, ArrowRight, Mail } from "lucide-react";
 import type { SponsorTier } from "@/lib/data";
 const TIER_STYLES: Record<SponsorTier, { grow: string; glow: string }> = {
-  Title:    { grow: "group-hover:scale-[1.14]", glow: "group-hover:drop-shadow-[0_8px_16px_rgba(0,0,0,0.28)]" },
   Platinum: { grow: "group-hover:scale-[1.12]", glow: "group-hover:drop-shadow-[0_7px_14px_rgba(0,0,0,0.24)]" },
   Gold:     { grow: "group-hover:scale-[1.10]", glow: "group-hover:drop-shadow-[0_6px_12px_rgba(0,0,0,0.20)]" },
   Silver:   { grow: "group-hover:scale-[1.08]", glow: "group-hover:drop-shadow-[0_5px_10px_rgba(0,0,0,0.16)]" },
-  Partner:  { grow: "group-hover:scale-[1.06]", glow: "group-hover:drop-shadow-[0_4px_8px_rgba(0,0,0,0.12)]" },
+  Bronze:  { grow: "group-hover:scale-[1.06]", glow: "group-hover:drop-shadow-[0_4px_8px_rgba(0,0,0,0.12)]" },
 };
 export default function SponsorsPage() {
   return (
@@ -63,9 +62,9 @@ export default function SponsorsPage() {
             </div>
           ))}
 
-          <Link
-            href="/contact"
-            className="group flex flex-col items-center justify-center text-center bg-vintage-navy rounded-xl p-8 shadow-lg hover:-translate-y-1 transition-all cursor-pointer border-2 border-vintage-navy hover:border-vintage-orange relative overflow-hidden"
+          <Link 
+          href="/contact" 
+          className="group md:col-span-2 flex flex-col items-center justify-center text-center bg-vintage-navy rounded-xl p-8 shadow-lg hover:-translate-y-1 transition-all cursor-pointer border-2 border-vintage-navy hover:border-vintage-orange relative overflow-hidden"
           >
             <div className="absolute inset-0 bg-vintage-orange opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
 

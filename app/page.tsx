@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <main className="flex flex-col min-h-screen bg-vintage-white selection:bg-vintage-orange selection:text-white">
       {/* 1. HERO SECTION */}
-      <section className="relative h-[calc(100vh-5rem)] min-h-[600px] flex items-end pb-12 overflow-hidden">
+      <section className="relative h-[calc(100vh-5rem)] min-h-[600px] flex items-end pb-24 md:pb-32 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/RacingActionCROP2.jpg"
@@ -20,7 +20,7 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-t from-vintage-navy via-vintage-navy/50 to-transparent opacity-90" />
         </div>
 
-        <div className="container relative z-10 px-4">
+        <div className="relative z-10 w-full px-6 md:px-12 lg:px-[5vw]">
           <div className="max-w-4xl">
             <h5 className="text-vintage-orange font-bold tracking-[0.2em] uppercase mb-4 animate-fade-in-up">
               University of California, Irvine
@@ -31,7 +31,7 @@ export default function HomePage() {
               The Future.
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 max-w-2xl font-light leading-relaxed mb-8">
-              We are Anteater Electric Racing. Our team is dedicated to advancing collegiate electric racing and providing our 80+ students with valuable educational experiences.             </p>
+              We are Anteater Electric Racing. Our team is dedicated to advancing collegiate electric racing and providing our 100+ students with valuable educational experiences.             </p>
             <div className="flex flex-wrap gap-4">
               <Link
                 href="/about"

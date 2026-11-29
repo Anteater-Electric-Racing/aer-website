@@ -14,7 +14,7 @@ export default function ContactPage() {
     <main className="flex flex-col min-h-screen bg-vintage-white">
       <Hero
         title="Contact Us"
-        subtitle="Connect with UCI Formula SAE"
+        subtitle="Connect with Anteater Electric Racing"
         backgroundImage="/images/MZdramaticShotCROP.jpg"
       />
 

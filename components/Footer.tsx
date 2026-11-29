@@ -108,7 +108,7 @@ export function Footer() {
                 <Instagram className="w-5 h-5" />
               </a>
               <a
-                href="https://www.linkedin.com/company/uci-fsae-electric-racing/"
+                href="https://www.linkedin.com/in/anteaterelectricracing/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white/10 p-3 rounded-full hover:bg-vintage-orange hover:text-white transition-all"

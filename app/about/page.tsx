@@ -17,7 +17,7 @@ export default function AboutPage() {
       <Hero
         title="About Anteater Electric Racing"
         subtitle="Driving the Future of Electric Racing"
-        backgroundImage="/images/staring_crop.jpg"
+        backgroundImage="/images/About_Us_Header.jpg"
       />
 
       {/* Mission Section */}

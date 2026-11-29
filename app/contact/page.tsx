@@ -15,7 +15,7 @@ export default function ContactPage() {
       <Hero
         title="Contact Us"
         subtitle="Connect with Anteater Electric Racing"
-        backgroundImage="/images/MZdramaticShotCROP.jpg"
+        backgroundImage="/images/Contact_Us_Header.jpg"
       />
 
       <section className="py-20 container mx-auto px-4">

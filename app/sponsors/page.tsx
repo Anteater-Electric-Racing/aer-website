@@ -16,7 +16,7 @@ export default function SponsorsPage() {
       <Hero
         title="Our Sponsors"
         subtitle="Powering Innovation in Electric Racing"
-        backgroundImage="/images/helmet_back.jpg"
+        backgroundImage="/images/Sponsors_Header.jpg"
       />
 
       {/* Tiers Section */}

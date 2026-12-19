@@ -99,7 +99,7 @@ export const CURRENT_SPONSORS: Sponsor[] = [
   {
     name: "Airtech",
     tier: "Platinum",
-    logo: "/sponsor-logos/airtech_logo.jpg",
+    logo: "/sponsor-logos/airtech_logo.png",
     url: "https://airtech.com/",
   },
   {
@@ -123,7 +123,7 @@ export const CURRENT_SPONSORS: Sponsor[] = [
   { //Not sure if this sponsor is for this year
     name: "PEC Tools",
     tier: "Silver",
-    logo: "/sponsor-logos/pectools_logo.jpeg",
+    logo: "/sponsor-logos/pectools_logo.png",
     url: "https://www.pectools.com/",
   }, //Not sure if this sponsor is for this year
   { name: "Osh Cut", 
@@ -152,7 +152,7 @@ export const CURRENT_SPONSORS: Sponsor[] = [
   { //Not sure if this sponsor is for this year
     name: "Perficient",
     tier: "Bronze",
-    logo: "/sponsor-logos/perficient_logo.jpg",
+    logo: "/sponsor-logos/perficient_logo.png",
     url: "https://www.perficient.com/",
   },
   { //Not sure if this sponsor is for this year
@@ -212,7 +212,7 @@ export const CURRENT_SPONSORS: Sponsor[] = [
   {
     name: "VI-Grade",
     tier: "Bronze",
-    logo: "/sponsor-logos/vi-grade_red_logo.jpg",
+    logo: "/sponsor-logos/vi-grade_red_logo.png",
     url: "http://www.vi-grade.com/",
   },
   {

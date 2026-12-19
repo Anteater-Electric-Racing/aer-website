@@ -210,6 +210,12 @@ export const CURRENT_SPONSORS: Sponsor[] = [
     url: "https://himac2.uci.edu/",
   },
   {
+    name: "VI-Grade",
+    tier: "Bronze",
+    logo: "/sponsor-logos/vi-grade_red_logo.jpg",
+    url: "http://www.vi-grade.com/",
+  },
+  {
     name: "The Fugate Family",
     tier: "Platinum",
     logo: "/sponsor-logos/fugate_family_logo.png",
